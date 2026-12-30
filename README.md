@@ -46,7 +46,11 @@ Scarica il repo come ZIP (pulsante **Code → Download ZIP**) e caricalo in *Imp
 - [Diritto amministrativo](https://github.com/faicarriera-com/skill-diritto-amministrativo)
 - [Enti locali (TUEL)](https://github.com/faicarriera-com/skill-enti-locali)
 - [Pubblico impiego](https://github.com/faicarriera-com/skill-pubblico-impiego)
+- [Informatica](https://github.com/faicarriera-com/skill-informatica-concorsi)
+- [Inglese](https://github.com/faicarriera-com/skill-inglese-concorsi)
 - [Ragionamento logico](https://github.com/faicarriera-com/skill-ragionamento-logico)
+
+Scadenze dei concorsi nel tuo calendario: [calendario-concorsi](https://github.com/faicarriera-com/calendario-concorsi).
 
 Trovi tutto su [github.com/faicarriera-com](https://github.com/faicarriera-com). Su [faicarriera.com](https://faicarriera.com/?utm_source=github&utm_medium=referral&utm_campaign=skill-anticorruzione-trasparenza) trovi i bandi di concorso aggiornati, i quiz e il tutor AI completo.
 
